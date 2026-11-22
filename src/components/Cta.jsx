@@ -29,7 +29,7 @@ export default function Cta({ t, onBook }) {
           <button
             type="button"
             onClick={onBook}
-            className="inline-flex items-center gap-2 text-sm font-semibold text-brand-300 underline-offset-4 hover:text-heading hover:underline"
+            className="inline-flex min-h-[44px] items-center gap-2 text-sm font-semibold text-brand-300 underline-offset-4 hover:text-heading hover:underline"
           >
             <CalendarPlus className="h-4 w-4" />
             {t.book.button}

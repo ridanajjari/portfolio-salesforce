@@ -118,9 +118,14 @@ export default function Contact({ t, onBook }) {
                     onChange={update("name")}
                     autoComplete="name"
                     aria-invalid={!!errors.name}
+                    aria-describedby={errors.name ? "err-name" : undefined}
                     className={`${field} ${errors.name ? "border-brand-500" : "border-ink-700"}`}
                   />
-                  {errors.name && <span className="mt-1 block text-xs text-brand-400">{errors.name}</span>}
+                  {errors.name && (
+                    <span id="err-name" role="alert" className="mt-1 block text-xs text-brand-400">
+                      {errors.name}
+                    </span>
+                  )}
                 </label>
                 <label className="block text-sm font-medium text-ink-300">
                   {t.contact.email}
@@ -130,9 +135,14 @@ export default function Contact({ t, onBook }) {
                     onChange={update("email")}
                     autoComplete="email"
                     aria-invalid={!!errors.email}
+                    aria-describedby={errors.email ? "err-email" : undefined}
                     className={`${field} ${errors.email ? "border-brand-500" : "border-ink-700"}`}
                   />
-                  {errors.email && <span className="mt-1 block text-xs text-brand-400">{errors.email}</span>}
+                  {errors.email && (
+                    <span id="err-email" role="alert" className="mt-1 block text-xs text-brand-400">
+                      {errors.email}
+                    </span>
+                  )}
                 </label>
               </div>
               <label className="mt-5 block text-sm font-medium text-ink-300">
@@ -142,9 +152,14 @@ export default function Contact({ t, onBook }) {
                   value={form.message}
                   onChange={update("message")}
                   aria-invalid={!!errors.message}
+                  aria-describedby={errors.message ? "err-message" : undefined}
                   className={`${field} resize-y ${errors.message ? "border-brand-500" : "border-ink-700"}`}
                 />
-                {errors.message && <span className="mt-1 block text-xs text-brand-400">{errors.message}</span>}
+                {errors.message && (
+                  <span id="err-message" role="alert" className="mt-1 block text-xs text-brand-400">
+                    {errors.message}
+                  </span>
+                )}
               </label>
 
               {/* honeypot: hidden from people, filled in by spam bots */}

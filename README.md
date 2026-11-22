@@ -1,6 +1,6 @@
 # portfolio-salesforce
 
-Hi, I'm Rida Najjari, a Salesforce developer and administrator in Paris. I build Salesforce solutions that hold up in production: Lightning Web Components, Apex and Flow delivered on Sales Cloud and Service Cloud at Vulcain Engineering Group, from requirements gathering to Production deployment. I hold 4 Salesforce certifications: Platform Administrator, Platform App Builder, Platform Developer I and Associate.
+Hi, I'm Rida Najjari, a Salesforce Consultant in Paris working as a developer, administrator and business analyst. I turn business needs into specs, then build and deploy solutions that hold up in production: Lightning Web Components, Apex and Flow on Sales Cloud and Service Cloud at Vulcain Engineering Group. I hold 4 Salesforce certifications: Platform Administrator, Platform App Builder, Platform Developer I and Associate.
 
 This repo is the code of my personal website. I wanted one place where a recruiter or a tech lead can quickly see my background and open the code of the Salesforce projects I've built, instead of only reading a PDF.
 
