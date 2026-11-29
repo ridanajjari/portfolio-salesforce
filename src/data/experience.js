@@ -1,6 +1,6 @@
 export const EXPERIENCE = [
   {
-    role: { en: "Salesforce Consultant (work-study)", fr: "Consultant Salesforce (alternance)" },
+    role: { en: "Salesforce Consultant", fr: "Consultant Salesforce" },
     company: "Vulcain Engineering Group",
     place: "Neuilly-sur-Seine, France",
     period: { en: "Jan 2026", fr: "Janv. 2026" },
@@ -21,30 +21,44 @@ export const EXPERIENCE = [
     },
   },
   {
-    role: { en: "Technical Support Engineer", fr: "Ingénieur Support Technique" },
+    role: { en: "Salesforce Consultant", fr: "Consultant Salesforce" },
     company: "Dell Technologies",
-    place: { en: "Hybrid", fr: "Hybride" },
-    period: { en: "Sep 2023 – Dec 2025", fr: "Sept. 2023 – Déc. 2025" },
+    place: { en: "Casablanca, Morocco", fr: "Casablanca, Maroc" },
+    period: { en: "Nov 2023 – Aug 2025", fr: "Nov. 2023 – Août 2025" },
     points: {
       en: [
-        "High-volume L1 / L2 support under SLA: diagnosed and resolved system, network, storage and application incidents.",
-        "Improved ITSM processes: ticket categorization, escalation routing and resolution times.",
+        "Administered and configured the Service Cloud org of the customer support call centre: fields, permission sets, user access and platform setup.",
+        "Designed Flow automations and developed Apex and Lightning Web Components.",
+        "Ran bulk data loads, checked CRM data quality and built reports and dashboards.",
+        "Led stakeholder workshops, mapped as-is / to-be processes, wrote user stories and functional specs, and prioritised the backlog in Jira.",
+        "Supported and trained Salesforce users and resolved incidents under SLA.",
       ],
       fr: [
-        "Support L1 / L2 à fort volume sous SLA : diagnostic et résolution d'incidents systèmes, réseau, stockage et applications.",
-        "Amélioration des processus ITSM : catégorisation des tickets, routage des escalades, délais de résolution.",
+        "Administration et paramétrage de l'org Service Cloud du centre d'appels du support client : champs, permission sets, accès utilisateurs et configuration de la plateforme.",
+        "Conception d'automatisations Flow, développement Apex et Lightning Web Components.",
+        "Chargements de données en masse, contrôle de la qualité des données CRM, rapports et tableaux de bord.",
+        "Ateliers avec les parties prenantes, modélisation des processus (as-is / to-be), user stories et spécifications fonctionnelles ; priorisation du backlog dans Jira.",
+        "Accompagnement et formation des utilisateurs Salesforce, résolution d'incidents sous SLA.",
       ],
     },
   },
   {
     role: { en: "Software Engineer", fr: "Ingénieur Logiciel" },
     company: "Sofrecom",
-    place: { en: "Rabat, Morocco · Hybrid", fr: "Rabat, Maroc · Hybride" },
-    period: { en: "Oct 2022 – Apr 2023", fr: "Oct. 2022 – Avr. 2023" },
+    place: { en: "Rabat, Morocco", fr: "Rabat, Maroc" },
+    period: { en: "Oct 2022 – Sep 2023", fr: "Oct. 2022 – Sept. 2023" },
     points: {
-      en: ["Customer loyalty app for web and mobile (React, React Native): REST APIs, Redux Toolkit, Jest tests."],
+      en: [
+        "Customer loyalty app for web and mobile with personalised rewards, exclusive offers and real-time transaction tracking.",
+        "Built responsive, component-based interfaces for web (React) and mobile (React Native), mobile-first.",
+        "Integrated REST APIs to show loyalty points, offers and transaction history with real-time sync.",
+        "Centralised state with Redux Toolkit and wrote Jest unit test suites.",
+      ],
       fr: [
-        "Application de fidélisation clients web et mobile (React, React Native) : API REST, Redux Toolkit, tests Jest.",
+        "Application de fidélisation clients web et mobile : récompenses personnalisées, offres exclusives et suivi des transactions en temps réel.",
+        "Interfaces responsives en composants pour le web (React) et le mobile (React Native), en mobile-first.",
+        "Intégration d'API REST : points de fidélité, offres et historique des transactions, synchronisés en temps réel.",
+        "Gestion d'état centralisée avec Redux Toolkit et suites de tests unitaires Jest.",
       ],
     },
   },
@@ -52,9 +66,9 @@ export const EXPERIENCE = [
 
 export const EDUCATION = [
   {
-    degree: { en: "Data Engineer (Master's level, work-study)", fr: "Data Engineer (Bac+5, alternance)" },
+    degree: { en: "Data Engineer (Master's level)", fr: "Data Engineer (Bac+5)" },
     school: "Institut F2i, Paris",
-    period: { en: "2025 – 2026 · in progress", fr: "2025 – 2026 · en cours" },
+    period: { en: "Sep 2025 – Dec 2026 · in progress", fr: "Sept. 2025 – Déc. 2026 · en cours" },
   },
   {
     degree: {
@@ -65,8 +79,11 @@ export const EDUCATION = [
     period: { en: "2019 – 2022", fr: "2019 – 2022" },
   },
   {
-    degree: { en: "BTS, Software Systems Development", fr: "BTS Développement de Systèmes Informatiques" },
-    school: "Settat, Morocco",
+    degree: {
+      en: "BTS, Software Systems Development (2-year degree)",
+      fr: "BTS Développement de Systèmes Informatiques (Bac+2)",
+    },
+    school: { en: "Lycée Technique, Settat, Morocco", fr: "Lycée Technique, Settat, Maroc" },
     period: { en: "2017 – 2019", fr: "2017 – 2019" },
   },
 ];

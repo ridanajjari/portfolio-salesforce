@@ -1,6 +1,6 @@
 # portfolio-salesforce
 
-Hi, I'm Rida Najjari, a Salesforce Consultant in Paris working as a developer, administrator and business analyst. I turn business needs into specs, then build and deploy solutions that hold up in production: Lightning Web Components, Apex and Flow on Sales Cloud and Service Cloud at Vulcain Engineering Group. I hold 4 Salesforce certifications: Platform Administrator, Platform App Builder, Platform Developer I and Associate.
+Hi, I'm Rida Najjari, a Salesforce Consultant in Paris working as a developer, administrator and business analyst. I turn business needs into specs, then build and deploy solutions that hold up in production: Lightning Web Components, Apex and Flow on Sales Cloud and Service Cloud at Vulcain Engineering Group, after nearly two years as a Salesforce Consultant on Service Cloud at Dell Technologies. I hold 3 Salesforce certifications: Platform Administrator, Platform App Builder and Platform Foundations.
 
 This repo is the code of my personal website. I wanted one place where a recruiter or a tech lead can quickly see my background and open the code of the Salesforce projects I've built, instead of only reading a PDF.
 
@@ -16,13 +16,13 @@ This repo is the code of my personal website. I wanted one place where a recruit
 ![Home page in the light theme](docs/screenshot-hero-light.png)
 
 - An About section with a few numbers and how I work
-- My experience (Vulcain Engineering Group, Dell Technologies, Sofrecom), shown as a timeline that scrolls sideways on desktop, and my education (Institut F2i, EMSI)
+- My experience (Vulcain Engineering Group, Dell Technologies, Sofrecom), shown as a timeline that scrolls sideways on desktop, and my education (Institut F2i, EMSI, Lycée Technique de Settat)
 - A live demo: two of my Apex projects replayed in the browser on a screen that looks like Salesforce Lightning, with the same rules as the Custom Metadata in the repos and sample data only
 
 ![Live demo section](docs/screenshot-demo.png)
 
 - My Salesforce projects, with filters, a short case study for each one and a link to its GitHub repo
-- My 4 certifications and my skills, grouped by area
+- My 3 certifications and my skills, grouped by area
 - A "Book a call" window to propose a day and a time
 - A contact form that sends the message straight from the page, plus my email and LinkedIn
 - A command menu (Ctrl + K) to jump to any section
@@ -49,7 +49,7 @@ Test results and coverage were measured in a Salesforce Developer Edition org at
 
 React 18 with Vite, Tailwind CSS for styling, Framer Motion for the animations, three.js for the 3D cloud and lucide-react for icons. There's no backend of my own: the contact form is handled by Netlify Forms, which emails me each message.
 
-The content lives in plain data files: the texts in both languages in `src/i18n/`, and experience, projects, case studies and skills in `src/data/`. The sections themselves are in `src/components/`, so when something changes in my career I only edit the data files. The colours of both themes are defined once in `src/index.css`. `npm run lint` runs ESLint and `npm run format` runs Prettier. The CV you download from the site is `public/Rida_Najjari_CV_Salesforce.pdf`.
+The content lives in plain data files: the texts in both languages in `src/i18n/`, and experience, projects, case studies and skills in `src/data/`. The sections themselves are in `src/components/`, so when something changes in my career I only edit the data files. The colours of both themes are defined once in `src/index.css`. `npm run lint` runs ESLint and `npm run format` runs Prettier. The CV you download from the site is `public/Rida_Najjari_CV.pdf`.
 
 Animations are switched off for visitors whose device asks for reduced motion. I checked the layout on phone and desktop sizes. On mobile it looks like this:
 

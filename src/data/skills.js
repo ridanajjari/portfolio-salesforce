@@ -58,7 +58,7 @@ export const SKILLS = [
   {
     icon: Cloud,
     title: { en: "Clouds", fr: "Clouds" },
-    items: ["Sales Cloud", "Service Cloud", "Experience Cloud"],
+    items: ["Sales Cloud", "Service Cloud", "Experience Cloud", "Marketing Cloud"],
   },
   {
     icon: Database,
@@ -73,6 +73,10 @@ export const SKILLS = [
       "GitHub",
       "GitLab CI/CD",
       "Jenkins",
+      "Docker",
+      "Kubernetes",
+      "Azure",
+      "Google Cloud",
     ],
   },
   {
@@ -94,7 +98,25 @@ export const SKILLS = [
   {
     icon: Terminal,
     title: { en: "Other Tech", fr: "Autres technologies" },
-    items: ["JavaScript", "Java", "Spring Boot", "Python", "SQL", "React"],
+    items: [
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "React",
+      "React Native",
+      "Angular",
+      "Tailwind CSS",
+      "Java",
+      "Jakarta EE",
+      "Spring Boot",
+      "Hibernate",
+      "Python",
+      "C/C++",
+      "SQL",
+      "MySQL",
+      "SQL Server",
+      "MongoDB",
+    ],
   },
   {
     icon: Languages,

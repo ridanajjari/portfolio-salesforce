@@ -27,7 +27,7 @@ export const UI = {
       kicker: "About",
       title: "Salesforce Consultant",
       p1: "I'm a Salesforce Consultant at Vulcain Engineering Group. I work with stakeholders to turn business needs into specs, build the solution as a developer (Lightning Web Components, Apex, Flow), configure it as an admin (profiles, permission sets, validation rules), and run the deployments from Dev to Production myself.",
-      p2: "Before Salesforce I spent two years in L1 / L2 support at Dell Technologies and built a React loyalty app at Sofrecom. That mix is why I look at three sides: what the business needs, code that scales, and an org that users and admins can actually live with.",
+      p2: "Before that I spent nearly two years as a Salesforce Consultant at Dell Technologies, on the Service Cloud org of the customer support call centre, and built a React loyalty app at Sofrecom. That mix is why I look at three sides: what the business needs, code that scales, and an org that users and admins can actually live with.",
       stats: {
         years: "years in IT",
         certs: "Salesforce certified",
@@ -50,7 +50,7 @@ export const UI = {
         },
       ],
     },
-    certs: { kicker: "Credentials", title: "4x Salesforce Certified", label: "Salesforce Certified" },
+    certs: { kicker: "Credentials", title: "3x Salesforce Certified", label: "Salesforce Certified" },
     exp: {
       kicker: "Career",
       title: "Experience & Education",
@@ -201,7 +201,7 @@ export const UI = {
       kicker: "À propos",
       title: "Consultant Salesforce",
       p1: "Je suis Consultant Salesforce chez Vulcain Engineering Group. Je transforme les besoins métier en spécifications avec les parties prenantes, je développe la solution (Lightning Web Components, Apex, Flow), je la configure en tant qu'admin (profils, permission sets, règles de validation) et je pilote moi-même les déploiements de Dev à la Production.",
-      p2: "Avant Salesforce, j'ai passé deux ans en support L1 / L2 chez Dell Technologies et développé une application de fidélisation en React chez Sofrecom. D'où mon attention à trois côtés : le besoin métier, du code qui tient la charge, et une org agréable pour les utilisateurs comme pour les admins.",
+      p2: "Auparavant, j'ai passé près de deux ans comme Consultant Salesforce chez Dell Technologies, sur l'org Service Cloud du centre d'appels du support client, et développé une application de fidélisation en React chez Sofrecom. D'où mon attention à trois côtés : le besoin métier, du code qui tient la charge, et une org agréable pour les utilisateurs comme pour les admins.",
       stats: {
         years: "ans d'expérience IT",
         certs: "certifié Salesforce",
@@ -224,7 +224,7 @@ export const UI = {
         },
       ],
     },
-    certs: { kicker: "Certifications", title: "4 certifications Salesforce", label: "Salesforce Certified" },
+    certs: { kicker: "Certifications", title: "3 certifications Salesforce", label: "Salesforce Certified" },
     exp: {
       kicker: "Parcours",
       title: "Expérience & Formation",
