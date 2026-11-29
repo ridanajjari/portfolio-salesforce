@@ -157,11 +157,11 @@ export default function Experience({ t, lang }) {
         </Reveal>
         <div className="grid gap-5 md:grid-cols-3">
           {EDUCATION.map((e, i) => (
-            <Reveal key={e.school} delay={i * 0.1} className="h-full">
+            <Reveal key={e.period.en} delay={i * 0.1} className="h-full">
               <div className="spotlight h-full rounded-2xl border border-ink-800 bg-ink-900/70 p-6 transition-all duration-300 hover:-translate-y-1 hover:border-brand-400/60">
                 <span className="font-mono text-xs font-medium text-ink-400">{pick(e.period, lang)}</span>
                 <h4 className="mt-2 font-semibold text-heading">{pick(e.degree, lang)}</h4>
-                <p className="mt-1 text-sm text-brand-400">{e.school}</p>
+                <p className="mt-1 text-sm text-brand-400">{pick(e.school, lang)}</p>
               </div>
             </Reveal>
           ))}

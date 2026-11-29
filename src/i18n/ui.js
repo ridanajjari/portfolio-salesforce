@@ -13,10 +13,10 @@ export const UI = {
     },
     hero: {
       hello: "Hi, I'm",
-      headline: "Salesforce Developer and Administrator",
+      headline: "Salesforce Consultant",
       pitch:
-        "I build Salesforce solutions that hold up in production: Lightning Web Components, Apex and Flow delivered on Sales Cloud and Service Cloud at Vulcain Engineering Group, from requirements gathering to Production deployment. Bulk-safe, tested code you can check for yourself in 4 public repos.",
-      location: "Paris, France · Open to France & Morocco",
+        "I'm a Salesforce Consultant at Vulcain Engineering Group. I gather business requirements, write the specs, then build and run the solution: Lightning Web Components, Apex and Flow, plus admin work and Production deployments on Sales Cloud and Service Cloud. Bulk-safe, tested code you can check for yourself in 5 public repos.",
+      location: "Paris, France",
       download: "Download CV",
       contact: "Get in Touch",
       scroll: "Scroll",
@@ -25,9 +25,9 @@ export const UI = {
     },
     about: {
       kicker: "About",
-      title: "Developer and admin in one profile",
-      p1: "I'm a Salesforce Consultant at Vulcain Engineering Group, where I deliver Lightning Web Components, Apex and Flow automations on Sales Cloud and Service Cloud, and run the deployments from Dev to Production myself.",
-      p2: "Before Salesforce I spent two years in L1 / L2 support at Dell Technologies and built a React loyalty app at Sofrecom. That mix is why I care about both sides: code that scales, and an org that users and admins can actually live with.",
+      title: "Salesforce Consultant",
+      p1: "I'm a Salesforce Consultant at Vulcain Engineering Group. I work with stakeholders to turn business needs into specs, build the solution as a developer (Lightning Web Components, Apex, Flow), configure it as an admin (profiles, permission sets, validation rules), and run the deployments from Dev to Production myself.",
+      p2: "Before that I spent nearly two years as a Salesforce Consultant at Dell Technologies, on the Service Cloud org of the customer support call centre, and built a React loyalty app at Sofrecom. That mix is why I look at three sides: what the business needs, code that scales, and an org that users and admins can actually live with.",
       stats: {
         years: "years in IT",
         certs: "Salesforce certified",
@@ -50,7 +50,7 @@ export const UI = {
         },
       ],
     },
-    certs: { kicker: "Credentials", title: "4x Salesforce Certified", label: "Salesforce Certified" },
+    certs: { kicker: "Credentials", title: "3x Salesforce Certified", label: "Salesforce Certified" },
     exp: {
       kicker: "Career",
       title: "Experience & Education",
@@ -68,6 +68,7 @@ export const UI = {
       tabCase: "SLA case escalation",
       repo: "See the Apex code",
       simulation: "simulation",
+      badge: "Simulated demo · sample data, not a real org",
       app: "Sales & Service",
       details: "Details",
       lead: {
@@ -112,6 +113,9 @@ export const UI = {
       problem: "The problem",
       built: "What I built",
       result: "Measured result",
+      ba: "Business analysis",
+      stories: "User stories",
+      criteria: "Acceptance criteria",
       all: "See all repositories on GitHub",
       filters: { all: "All", apex: "Apex", lwc: "LWC", integration: "Integration", flow: "Flow" },
     },
@@ -183,10 +187,10 @@ export const UI = {
     },
     hero: {
       hello: "Bonjour, je suis",
-      headline: "Développeur et Administrateur Salesforce",
+      headline: "Consultant Salesforce",
       pitch:
-        "Je conçois des solutions Salesforce qui tiennent en production : Lightning Web Components, Apex et Flow livrés sur Sales Cloud et Service Cloud chez Vulcain Engineering Group, du recueil du besoin au déploiement en Production. Un code testé et pensé pour le volume, à vérifier dans 4 dépôts publics.",
-      location: "Paris, France · Mobilité France et Maroc",
+        "Je suis Consultant Salesforce chez Vulcain Engineering Group. Je recueille les besoins métier, rédige les spécifications, puis je conçois et fais tourner la solution : Lightning Web Components, Apex et Flow, administration et déploiements en Production sur Sales Cloud et Service Cloud. Un code testé et pensé pour le volume, à vérifier dans 5 dépôts publics.",
+      location: "Paris, France",
       download: "Télécharger le CV",
       contact: "Me contacter",
       scroll: "Défiler",
@@ -195,9 +199,9 @@ export const UI = {
     },
     about: {
       kicker: "À propos",
-      title: "Développeur et admin, un seul profil",
-      p1: "Je suis Consultant Salesforce chez Vulcain Engineering Group, où je livre des Lightning Web Components, de l'Apex et des automatisations Flow sur Sales Cloud et Service Cloud, et où je pilote moi-même les déploiements de Dev à la Production.",
-      p2: "Avant Salesforce, j'ai passé deux ans en support L1 / L2 chez Dell Technologies et développé une application de fidélisation en React chez Sofrecom. D'où mon attention aux deux côtés : du code qui tient la charge, et une org agréable pour les utilisateurs comme pour les admins.",
+      title: "Consultant Salesforce",
+      p1: "Je suis Consultant Salesforce chez Vulcain Engineering Group. Je transforme les besoins métier en spécifications avec les parties prenantes, je développe la solution (Lightning Web Components, Apex, Flow), je la configure en tant qu'admin (profils, permission sets, règles de validation) et je pilote moi-même les déploiements de Dev à la Production.",
+      p2: "Auparavant, j'ai passé près de deux ans comme Consultant Salesforce chez Dell Technologies, sur l'org Service Cloud du centre d'appels du support client, et développé une application de fidélisation en React chez Sofrecom. D'où mon attention à trois côtés : le besoin métier, du code qui tient la charge, et une org agréable pour les utilisateurs comme pour les admins.",
       stats: {
         years: "ans d'expérience IT",
         certs: "certifié Salesforce",
@@ -220,7 +224,7 @@ export const UI = {
         },
       ],
     },
-    certs: { kicker: "Certifications", title: "4 certifications Salesforce", label: "Salesforce Certified" },
+    certs: { kicker: "Certifications", title: "3 certifications Salesforce", label: "Salesforce Certified" },
     exp: {
       kicker: "Parcours",
       title: "Expérience & Formation",
@@ -238,6 +242,7 @@ export const UI = {
       tabCase: "Escalade des Cases (SLA)",
       repo: "Voir le code Apex",
       simulation: "simulation",
+      badge: "Démo simulée · données d'exemple, pas une vraie org",
       app: "Ventes & Service",
       details: "Détails",
       lead: {
@@ -282,6 +287,9 @@ export const UI = {
       problem: "Le problème",
       built: "Ce que j'ai construit",
       result: "Résultat mesuré",
+      ba: "Analyse métier",
+      stories: "User stories",
+      criteria: "Critères d'acceptation",
       all: "Voir tous les dépôts sur GitHub",
       filters: { all: "Tous", apex: "Apex", lwc: "LWC", integration: "Intégration", flow: "Flow" },
     },

@@ -21,6 +21,35 @@ export const CASE_STUDIES = {
         "DML en succès partiel : post Chatter et e-mail au propriétaire uniquement pour les mises à jour réussies.",
       ],
     },
+    // business-analysis view: how the need is written down before any code (derived from the repo's behaviour)
+    ba: {
+      stories: {
+        en: [
+          "As a support manager, I want open Cases that breach their SLA to be escalated automatically, so that no urgent customer waits unnoticed.",
+          "As an administrator, I want to change the SLA thresholds myself, so that a rule change does not need a deployment.",
+          "As a Case owner, I want to be told when my Case is escalated, so that I can act on it quickly.",
+        ],
+        fr: [
+          "En tant que responsable support, je veux que les Cases ouverts hors SLA soient escaladés automatiquement, pour qu'aucun client urgent n'attende sans être vu.",
+          "En tant qu'administrateur, je veux modifier moi-même les seuils SLA, pour qu'un changement de règle ne demande pas de déploiement.",
+          "En tant que propriétaire d'un Case, je veux être prévenu quand mon Case est escaladé, pour agir rapidement.",
+        ],
+      },
+      criteria: {
+        en: [
+          "A Medium Case open for more than 48h becomes High; a High Case open for more than 24h becomes Critical.",
+          "A Case is not escalated twice in a row: age is counted from the last escalation.",
+          "The owner gets a Chatter post and an email only if the update succeeded.",
+          "One failing record does not block the others in the same run.",
+        ],
+        fr: [
+          "Un Case Medium ouvert depuis plus de 48h passe en High ; un Case High ouvert depuis plus de 24h passe en Critical.",
+          "Un Case n'est pas escaladé deux fois de suite : l'âge est compté depuis la dernière escalade.",
+          "Le propriétaire reçoit un post Chatter et un e-mail uniquement si la mise à jour a réussi.",
+          "Un enregistrement en erreur ne bloque pas les autres dans la même exécution.",
+        ],
+      },
+    },
   },
   "https://github.com/ridanajjari/lead-auto-assignment": {
     problem: {

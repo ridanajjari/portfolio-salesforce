@@ -388,6 +388,12 @@ export default function Demo({ t, lang }) {
       <div className="mx-auto max-w-6xl">
         <Reveal>
           <SectionHeading kicker={t.demo.kicker} title={t.demo.title} subtitle={t.demo.subtitle} />
+          <p className="-mt-6 mb-8 text-center">
+            <span className="inline-flex items-center gap-2 rounded-full border border-brand-400/50 bg-brand-500/10 px-3 py-1 font-mono text-xs font-medium text-brand-300">
+              <span className="h-1.5 w-1.5 rounded-full bg-accent-400" aria-hidden="true" />
+              {t.demo.badge}
+            </span>
+          </p>
         </Reveal>
 
         <Reveal from="scale">

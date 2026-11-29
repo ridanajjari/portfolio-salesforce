@@ -8,7 +8,7 @@ export default function Footer({ t }) {
         <p>
           © {new Date().getFullYear()} {PROFILE.name} · {t.footer.built}
         </p>
-        <a href="#home" className="inline-flex items-center gap-1.5 hover:text-brand-400">
+        <a href="#home" className="inline-flex min-h-[44px] items-center gap-1.5 hover:text-brand-400">
           {t.footer.top}
           <ArrowUp className="h-4 w-4" />
         </a>

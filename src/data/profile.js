@@ -3,7 +3,7 @@ export const PROFILE = {
   email: "najjaririda6@gmail.com",
   linkedin: "https://www.linkedin.com/in/rida-najjari",
   github: "https://github.com/ridanajjari",
-  cv: "/Rida_Najjari_CV_Salesforce.pdf",
+  cv: "/Rida_Najjari_CV.pdf",
 };
 
 export const SECTIONS = ["home", "about", "experience", "demo", "projects", "skills", "contact"];
@@ -11,7 +11,7 @@ export const SECTIONS = ["home", "about", "experience", "demo", "projects", "ski
 // numbers shown in the About section; `tests` is the sum of the Apex tests listed on the project cards
 export const STATS = [
   { key: "years", value: 4, prefix: "~" },
-  { key: "certs", value: 4, suffix: "x" },
+  { key: "certs", value: 3, suffix: "x" },
   { key: "repos", value: 5 },
   { key: "tests", value: 55 },
 ];

@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
-import { ArrowRight, CheckCircle2, ExternalLink, Lightbulb, Target, Trophy, X } from "lucide-react";
+import { ArrowRight, CheckCircle2, ClipboardList, ExternalLink, Lightbulb, Target, Trophy, X } from "lucide-react";
 import { CASE_STUDIES } from "../data/caseStudies";
 import { PROFILE } from "../data/profile";
 import { PROJECT_FILTERS, PROJECTS } from "../data/projects";
@@ -52,6 +52,34 @@ function CaseStudy({ project, t, lang, onClose }) {
         </ul>
       ),
     },
+    ...(study.ba
+      ? [
+          {
+            Icon: ClipboardList,
+            title: t.projects.ba,
+            body: (
+              <div className="space-y-4">
+                <div>
+                  <p className="mb-2 font-semibold text-heading">{t.projects.stories}</p>
+                  <ul className="list-disc space-y-1.5 pl-5">
+                    {pick(study.ba.stories, lang).map((s) => (
+                      <li key={s}>{s}</li>
+                    ))}
+                  </ul>
+                </div>
+                <div>
+                  <p className="mb-2 font-semibold text-heading">{t.projects.criteria}</p>
+                  <ul className="list-disc space-y-1.5 pl-5">
+                    {pick(study.ba.criteria, lang).map((c) => (
+                      <li key={c}>{c}</li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+            ),
+          },
+        ]
+      : []),
     {
       Icon: Trophy,
       title: t.projects.result,
@@ -257,7 +285,7 @@ export default function Projects({ t, lang }) {
             href={PROFILE.github}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 text-sm font-medium text-brand-400 hover:text-brand-300"
+            className="inline-flex min-h-[44px] items-center gap-2 text-sm font-medium text-brand-400 hover:text-brand-300"
           >
             {t.projects.all}
             <ExternalLink className="h-4 w-4" />

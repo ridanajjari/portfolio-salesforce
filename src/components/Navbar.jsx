@@ -16,8 +16,8 @@ function LangSwitch({ lang, setLang }) {
           type="button"
           onClick={() => setLang(l)}
           aria-pressed={lang === l}
-          className={`rounded-full px-3 py-1 uppercase transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-400 ${
-            lang === l ? "bg-brand-500 text-white" : "text-ink-400 hover:text-heading"
+          className={`min-h-[32px] min-w-[44px] rounded-full px-3 py-1.5 uppercase transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-400 ${
+            lang === l ? "bg-brand-600 text-white" : "text-ink-400 hover:text-heading"
           }`}
         >
           {l}
